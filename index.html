@@ -40,13 +40,13 @@
             </nav>
 
             <button id="menu-btn" class="md:hidden p-2 text-neutral-200 hover:text-white focus:outline-none" aria-label="메뉴 열기">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3.75 9h16.5m-16.5 6h16.5" />
                 </svg>
             </button>
         </div>
 
-        <div id="mobile-menu" class="hidden md:hidden bg-neutral-950/90 backdrop-blur-md border-b border-neutral-800 px-6 py-6 space-y-4">
+        <div id="mobile-menu" class="hidden md:hidden bg-neutral-950/95 backdrop-blur-md border-b border-neutral-800 px-6 py-6 space-y-4">
             <a href="#about" class="mobile-link block text-neutral-300 hover:text-white">회사소개</a>
             <a href="#services" class="mobile-link block text-neutral-300 hover:text-white">사업분야</a>
             <a href="#projects" class="mobile-link block text-neutral-300 hover:text-white">시공실적</a>
@@ -57,10 +57,10 @@
 
     <!-- 2. Hero Section (비디오 배경) -->
     <section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
-        <video autoPlay loop muted playsInline class="absolute inset-0 w-full h-full object-cover z-0 opacity-80 scale-105">
+        <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0 opacity-80 scale-105">
             <source src="hero-bg.mp4" type="video/mp4" />
         </video>
-        <div class="absolute inset-0 bg-black/30 z-10"></div>
+        <div class="absolute inset-0 bg-black/40 z-10"></div>
 
         <div class="relative z-20 max-w-7xl mx-auto px-6 sm:px-8 w-full text-left pt-12">
             <p class="text-blue-400 font-semibold tracking-widest text-xs sm:text-sm uppercase mb-4 drop-shadow">
@@ -213,8 +213,8 @@
         </div>
     </section>
 
-    <!-- 6. 기술 라이브러리 섹션 (Tech Library - 견적문의 게시판 뒤로 이동 완료) -->
-    <section id="tech" class="py-28 bg-neutral-950 border-t border-neutral-900">
+    <!-- 6. 기술 라이브러리 섹션 (Tech Library) -->
+    <section id="tech" class="py-28 bg-black border-t border-neutral-900">
         <div class="max-w-7xl mx-auto px-6 sm:px-8">
             
             <div class="text-center mb-20">
@@ -231,7 +231,7 @@
                 <div class="bg-neutral-900/90 border border-neutral-800 rounded-2xl p-6 sm:p-10 shadow-2xl flex flex-col md:flex-row gap-8 items-center">
                     <div class="w-full md:w-5/12 flex-shrink-0">
                         <div class="overflow-hidden rounded-xl border border-neutral-800 bg-black">
-                            <img src="2.jpg" onerror="this.src='2.jpeg'" alt="지하수 생성 원리" class="w-full h-64 sm:h-72 object-cover hover:scale-105 transition duration-500" />
+                            <img src="2.jpg" onerror="this.src='2.jpeg'" alt="지하수 생성 원리" loading="lazy" class="w-full h-64 sm:h-72 object-cover hover:scale-105 transition duration-500" />
                         </div>
                         <p class="text-xs text-neutral-400 text-center mt-3 font-mono">지하수 생성 및 순환 체계도</p>
                     </div>
@@ -252,7 +252,7 @@
                 <div class="bg-neutral-900/90 border border-neutral-800 rounded-2xl p-6 sm:p-10 shadow-2xl flex flex-col md:flex-row gap-8 items-center">
                     <div class="w-full md:w-5/12 flex-shrink-0">
                         <div class="overflow-hidden rounded-xl border border-neutral-800 bg-white/95 p-2">
-                            <img src="3.jpg" onerror="this.src='3.jpeg'" alt="관측정 개념도" class="w-full h-64 sm:h-72 object-contain hover:scale-105 transition duration-500" />
+                            <img src="3.jpg" onerror="this.src='3.jpeg'" alt="관측정 개념도" loading="lazy" class="w-full h-64 sm:h-72 object-contain hover:scale-105 transition duration-500" />
                         </div>
                         <p class="text-xs text-neutral-400 text-center mt-3 font-mono">지하수법 시행규칙 별표 8 표준 구조도</p>
                     </div>
@@ -273,15 +273,15 @@
                 <div class="bg-neutral-900/90 border border-neutral-800 rounded-2xl p-6 sm:p-10 shadow-2xl flex flex-col md:flex-row gap-8 items-center">
                     <div class="w-full md:w-5/12 flex-shrink-0 grid grid-cols-3 gap-2">
                         <div class="overflow-hidden rounded-xl border border-neutral-800 bg-black">
-                            <img src="4.jpg" onerror="this.src='4.jpeg'" alt="천공 리그 장비" class="w-full h-44 sm:h-52 object-cover hover:scale-110 transition duration-500" />
+                            <img src="4.jpg" onerror="this.src='4.jpeg'" alt="천공 리그 장비" loading="lazy" class="w-full h-44 sm:h-52 object-cover hover:scale-110 transition duration-500" />
                             <p class="text-[10px] text-neutral-400 text-center py-1 bg-neutral-950">천공 리그</p>
                         </div>
                         <div class="overflow-hidden rounded-xl border border-neutral-800 bg-black">
-                            <img src="5.jpg" onerror="this.src='5.jpeg'" alt="케이싱 용접 작업" class="w-full h-44 sm:h-52 object-cover hover:scale-110 transition duration-500" />
+                            <img src="5.jpg" onerror="this.src='5.jpeg'" alt="케이싱 용접 작업" loading="lazy" class="w-full h-44 sm:h-52 object-cover hover:scale-110 transition duration-500" />
                             <p class="text-[10px] text-neutral-400 text-center py-1 bg-neutral-950">강관 용접</p>
                         </div>
                         <div class="overflow-hidden rounded-xl border border-neutral-800 bg-black">
-                            <img src="8.jpg" onerror="this.src='8.jpeg'" alt="심도 천공 현장" class="w-full h-44 sm:h-52 object-cover hover:scale-110 transition duration-500" />
+                            <img src="8.jpg" onerror="this.src='8.jpeg'" alt="심도 천공 현장" loading="lazy" class="w-full h-44 sm:h-52 object-cover hover:scale-110 transition duration-500" />
                             <p class="text-[10px] text-neutral-400 text-center py-1 bg-neutral-950">심도 천공</p>
                         </div>
                     </div>
@@ -302,11 +302,11 @@
                 <div class="bg-neutral-900/90 border border-neutral-800 rounded-2xl p-6 sm:p-10 shadow-2xl flex flex-col md:flex-row gap-8 items-center">
                     <div class="w-full md:w-5/12 flex-shrink-0 grid grid-cols-2 gap-3">
                         <div class="overflow-hidden rounded-xl border border-neutral-800 bg-black">
-                            <img src="6.jpg" onerror="this.src='6.jpeg'" alt="상부보호통 내부 제어반" class="w-full h-48 sm:h-56 object-cover hover:scale-105 transition duration-500" />
+                            <img src="6.jpg" onerror="this.src='6.jpeg'" alt="상부보호통 내부 제어반" loading="lazy" class="w-full h-48 sm:h-56 object-cover hover:scale-105 transition duration-500" />
                             <p class="text-[10px] text-neutral-400 text-center py-1 bg-neutral-950">내부 제어반/계량기</p>
                         </div>
                         <div class="overflow-hidden rounded-xl border border-neutral-800 bg-black">
-                            <img src="7.jpg" onerror="this.src='7.jpeg'" alt="상부보호통 외부 완공" class="w-full h-48 sm:h-56 object-cover hover:scale-105 transition duration-500" />
+                            <img src="7.jpg" onerror="this.src='7.jpeg'" alt="상부보호통 외부 완공" loading="lazy" class="w-full h-48 sm:h-56 object-cover hover:scale-105 transition duration-500" />
                             <p class="text-[10px] text-neutral-400 text-center py-1 bg-neutral-950">외부 밀폐 보호통</p>
                         </div>
                     </div>
@@ -330,7 +330,7 @@
     <!-- 견적문의 작성 모달 팝업 창 -->
     <div id="modal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
         <div class="bg-neutral-900 border border-neutral-800 w-full max-w-lg rounded-2xl p-6 sm:p-8 shadow-2xl relative">
-            <button onclick="toggleModal()" class="absolute top-5 right-5 text-neutral-400 hover:text-white">
+            <button onclick="toggleModal()" class="absolute top-5 right-5 text-neutral-400 hover:text-white" aria-label="모달 닫기">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
             </button>
             <h3 class="text-xl font-bold text-white mb-2">지하수 개발 견적 문의</h3>
@@ -392,20 +392,23 @@
         </div>
     </footer>
 
-    <!-- 우측 하단 고정 카카오톡 상담 버튼 -->
-    <a href="https://open.kakao.com/o/sXXXXXX" target="_blank" rel="noopener noreferrer" 
-       class="fixed bottom-20 right-6 z-50 bg-[#FEE500] hover:bg-[#FADA0A] text-[#191919] font-bold py-2.5 px-4 rounded-full shadow-2xl flex items-center gap-2 border border-yellow-300 text-xs transition transform hover:scale-105">
-        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 3c-4.97 0-9 3.185-9 7.115 0 2.557 1.707 4.8 4.27 6.054-.188.702-.682 2.545-.78 2.94-.122.493.18.487.38.354.157-.105 2.515-1.708 3.535-2.4 1.83.255 2.067.255 1.595.255 4.97 0 9-3.185 9-7.115S16.97 3 12 3z"/></svg>
-        카톡 상담
-    </a>
+    <!-- 우측 하단 고정 플로팅 버튼 영역 -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col gap-3 items-end">
+        <!-- 카카오톡 상담 버튼 -->
+        <a href="https://open.kakao.com/o/sXXXXXX" target="_blank" rel="noopener noreferrer" 
+           class="bg-[#FEE500] hover:bg-[#FADA0A] text-[#191919] font-bold py-2.5 px-4 rounded-full shadow-2xl flex items-center gap-2 border border-yellow-300 text-xs transition transform hover:scale-105">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 3c-4.97 0-9 3.185-9 7.115 0 2.557 1.707 4.8 4.27 6.054-.188.702-.682 2.545-.78 2.94-.122.493.18.487.38.354.157-.105 2.515-1.708 3.535-2.4 1.83.255 2.067.255 1.595.255 4.97 0 9-3.185 9-7.115S16.97 3 12 3z"/></svg>
+            카톡 상담
+        </a>
 
-    <!-- 우측 하단 고정 모바일 전화 연결 버튼 -->
-    <a href="tel:010-8823-3292" class="md:hidden fixed bottom-6 right-6 z-50 bg-blue-600 hover:bg-blue-500 text-white font-semibold py-3 px-5 rounded-full shadow-lg flex items-center gap-2 border border-blue-400 text-sm">
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-        </svg>
-        전화 연결
-    </a>
+        <!-- 모바일 전용 전화 연결 버튼 -->
+        <a href="tel:010-8823-3292" class="md:hidden bg-blue-600 hover:bg-blue-500 text-white font-semibold py-2.5 px-4 rounded-full shadow-lg flex items-center gap-2 border border-blue-400 text-xs transition transform hover:scale-105">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+            </svg>
+            전화 연결
+        </a>
+    </div>
 
     <script>
         const menuBtn = document.getElementById('menu-btn');
